@@ -1,17 +1,29 @@
 [
-	{
-		"nome":"Sofia",
-		"cognome":"Bianchi",
-		"classe":"3L",
-		"voti":[
-			{
-				"materia":"storia",
-				"voto":9
-			},
-			{
-				"materia":"informatica",
-				"voto":6
-			}
-		]
-	}
+  {
+    "id": 1,
+    "nome": "Sofia Bianchi",
+    "classe": "3L",
+    "voti": [
+      { "materia": "Matematica", "valore": 8 },
+      { "materia": "Storia", "valore": 7 }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Luca Rossi",
+    "classe": "3L",
+    "voti": [
+      { "materia": "Matematica", "valore": 5 },
+      { "materia": "Inglese", "valore": 9 }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Marco Verdi",
+    "classe": "4L",
+    "voti": [
+      { "materia": "Storia", "valore": 6 },
+      { "materia": "Inglese", "valore": 6 }
+    ]
+  }
 ]
